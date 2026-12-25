@@ -1,0 +1,25 @@
+PASS purchase sale insufficient
+PASS income frequency
+PASS rent interval
+PASS roundtrip and corrupt
+PASS actual spawn callback and repeat guard
+PASS restart pending retains record
+PASS restart returning retains record
+PASS confirmed failure permits retry
+PASS migration VE1 through VE5
+PASS hash equality exact 64 bit
+PASS write failure prevents spawn
+PASS readback failure prevents spawn and retains pending
+PASS one damaged slot recovery
+PASS both damaged slots preserved
+PASS restart active retains record
+PASS unknown spawn result retains record
+TOTAL 16
+PASS sale clears fractional business accrual
+PASS legacy rent overflow rejected
+PASS recovery writes opposite surviving slot
+PASS all seven tabs render
+FINAL TOTAL 20
+PASS invalid clock rejected
+PASS business tab purchase and confirmed sale
+RELEASE TOTAL 22
